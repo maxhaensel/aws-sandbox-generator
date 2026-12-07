@@ -69,7 +69,7 @@
     "apollo-codegen-core": "0.40.9",
     "apollo-language-server": "1.26.9",
     "autoprefixer": "^10.7.1",
-    "cypress": "^16.4.0",
+    "cypress": "^16.5.0",
     "postcss": "^8.5.34",
     "tailwindcss": "^4.3.5"
   }
