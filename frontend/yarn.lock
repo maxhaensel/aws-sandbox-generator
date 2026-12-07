@@ -1312,10 +1312,10 @@
     tough-cookie "^5.0.0"
     tunnel-agent "^0.6.0"
 
-"@cypress/webpack-dev-server@^6.2.1":
-  version "6.2.1"
-  resolved "https://registry.yarnpkg.com/@cypress/webpack-dev-server/-/webpack-dev-server-6.2.1.tgz#9794d471f9e4879c89a6b3ebb6d48071d29a012d"
-  integrity sha512-eJFpoDmDFe5e1Ss0aAbjKCk9TfQoRseiA8Zam7mRLoMbam5nfaNdtFLThBtNHSKdXgHcvpULP32VIKnZ07bJmA==
+"@cypress/webpack-dev-server@^6.2.3":
+  version "6.2.3"
+  resolved "https://registry.yarnpkg.com/@cypress/webpack-dev-server/-/webpack-dev-server-6.2.3.tgz#1c218104270c6276331f78b4db69ffbd7451651f"
+  integrity sha512-h4loMU8/qeMvoxh8/MJhTVuvUGEh0nU2E4G9hPXFtSxFJ6ScMgKi/1x7LRoJ/WFDDhXeDy/mYZp6IV7pgadgiw==
   dependencies:
     find-up "6.3.0"
     fs-extra "9.1.0"
